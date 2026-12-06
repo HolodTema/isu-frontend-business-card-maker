@@ -9,6 +9,25 @@
     font-weight: bold;
 }
 
+.text_field.text-field--company {
+    margin-top: 32px;
+}
+
+.text-field {
+    width: 50%;
+    margin-top: 16px;
+}
+
+.text-field__caption {
+    color: #707070;
+    font-size: 14px;
+}
+
+.text-field__input {
+    margin-top: 4px;
+    font-size: 14px;
+    width: 100%;
+}
 
 .button {
     background-color: #3f88e8;
@@ -16,4 +35,8 @@
     border-radius: 32px;
     border: none;
     padding: 8px 24px;
+}
+
+.business-card-constructor__button-confirm {
+    margin-top: 16px;
 }

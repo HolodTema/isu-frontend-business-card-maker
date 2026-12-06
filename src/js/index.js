@@ -1,0 +1,26 @@
+(function () {
+    const buttonConfirm = document.querySelector('.business-card-constructor__button-confirm');
+
+    const inputCompany = document.querySelector('.text-field--company .text-field__input');
+    const inputHolderName = document.querySelector('.text-field--holder-name .text-field__input');
+    const inputJobPosition = document.querySelector('.text-field--job-position .text-field__input');
+    const inputPhone = document.querySelector('.text-field--phone .text-field__input');
+    const inputEmail = document.querySelector('.text-field--email .text-field__input');
+    const inputAddress = document.querySelector('.text-field--address .text-field__input');
+
+    const textPreviewCompany = document.querySelector('.business-card-frame__company-name');
+    const textPreviewHolderName = document.querySelector('.business-card-frame__holder-name');
+    const textPreviewJobPosition = document.querySelector('.business-card-frame__job-position');
+    const textPreviewPhone = document.querySelector('.business-card-frame__secondary-text--phone');
+    const textPreviewEmail = document.querySelector('.business-card-frame__secondary-text--email');
+    const textPreviewAddress = document.querySelector('.business-card-frame__secondary-text--address');
+
+    buttonConfirm.addEventListener('click', () => {
+        textPreviewCompany.textContent = inputCompany.value.trim().length === 0 ? "[Ваша компания]" : inputCompany.value.trim();
+        textPreviewHolderName.textContent = inputHolderName.value.trim().length === 0 ? "[Ваше ФИО]" : inputHolderName.value.trim();
+        textPreviewJobPosition.textContent = inputJobPosition.value.trim().length === 0 ? "[Ваша должность]" : inputJobPosition.value.trim();
+        textPreviewPhone.textContent = inputPhone.value.trim().length === 0 ? "[Ваш телефон]" : inputPhone.value.trim();
+        textPreviewEmail.textContent = inputEmail.value.trim().length === 0 ? "[Ваш email]" : inputEmail.value.trim();
+        textPreviewAddress.textContent = inputAddress.value.trim().length === 0 ? "[Ваш адрес]" : inputAddress.value.trim();
+    });
+})();

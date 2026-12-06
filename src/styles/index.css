@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    gap: 10px;
+}
+
+.business-card-constructor {
+    width: 50%;
+    padding: 32px 16px;
+}
+
+.business-card-constructor__header {
+    color: #707070;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.business-card-preview {
+    display: grid;
+    width: 50%;
+    height: 100%;
+    place-items: center;
+}
+
+.business-card-frame {
+    width: 450px;
+    height: 270px;
+    border-radius: 6px;
+    box-shadow: 0 4px 8px #202020;
+    padding: 24px 32px;
+}
+
+.business-card-frame__company-name {
+    color: #202020;
+    font-size: 13px;
+    text-align: center;
+}
+
+.business-card-frame__holder-name {
+    font-size: 26px;
+    text-align: center;
+    margin-top: 32px;
+    color: #202020;
+    font-weight: bold;
+}
+
+.business-card-frame__job-position {
+    font-size: 17px;
+    text-align: center;
+    margin-top: 8px;
+    color: #202020BF;
+}
+
+.business-card-frame__secondary-text.business-card-frame__secondary-text--phone {
+    margin-top: 16px;
+}
+
+.business-card-frame__secondary-text {
+    margin-left: 50%;
+    text-align: left;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.button {
+    background-color: #3f88e8;
+    color: white;
+    border-radius: 32px;
+    border: none;
+    padding: 8px 24px;
+}

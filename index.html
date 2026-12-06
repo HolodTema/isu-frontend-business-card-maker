@@ -1,13 +1,31 @@
 <!doctype html>
 <html lang="en">
-  <head>
+<head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" type="text/css" href="/src/styles/index.css"/>
     <title>isu-frontend-business-card-maker</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+</head>
+<body>
+<div class="business-card-constructor">
+    <p class="business-card-constructor__header">Конструктор визиток</p>
+    <div class="text-field">
+        <p class="text-field__caption"></p>
+        <input class="text-field__input">
+    </div>
+    <button class="button">Применить</button>
+</div>
+<div class="business-card-preview">
+    <div class="business-card-frame">
+        <p class="business-card-frame__company-name">ООО "Ориентир"</p>
+        <p class="business-card-frame__holder-name">Фёдоров Иван Семенович</p>
+        <p class="business-card-frame__job-position">Менеджер по развитию</p>
+        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--phone">8 (999) 123-45-67</p>
+        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--email">fedorov.is@orientir.org</p>
+        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--address">Иркутск, Байкальская, 421, оф. 12</p>
+    </div>
+</div>
+
+<script type="module" src="/src/main.js"></script>
+</body>
 </html>

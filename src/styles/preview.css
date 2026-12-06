@@ -1,0 +1,46 @@
+.business-card-preview {
+    display: grid;
+    width: 50%;
+    height: 100%;
+    place-items: center;
+}
+
+.business-card-frame {
+    width: 450px;
+    height: 270px;
+    border-radius: 6px;
+    box-shadow: 0 4px 8px #202020;
+    padding: 24px 32px;
+}
+
+.business-card-frame__company-name {
+    color: #202020;
+    font-size: 14px;
+    text-align: center;
+}
+
+.business-card-frame__holder-name {
+    font-size: 28px;
+    text-align: center;
+    margin-top: 40px;
+    color: #202020;
+    font-weight: bold;
+}
+
+.business-card-frame__job-position {
+    font-size: 20px;
+    text-align: center;
+    margin-top: 8px;
+    color: #202020BF;
+}
+
+.business-card-frame__secondary-text.business-card-frame__secondary-text--phone {
+    margin-top: 24px;
+}
+
+.business-card-frame__secondary-text {
+    margin-left: 50%;
+    text-align: left;
+    font-size: 14px;
+    margin-top: 12px;
+}

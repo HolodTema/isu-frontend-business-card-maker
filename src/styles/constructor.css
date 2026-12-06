@@ -1,0 +1,19 @@
+.business-card-constructor {
+    width: 50%;
+    padding: 32px 16px;
+}
+
+.business-card-constructor__header {
+    color: #707070;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+
+.button {
+    background-color: #3f88e8;
+    color: white;
+    border-radius: 32px;
+    border: none;
+    padding: 8px 24px;
+}

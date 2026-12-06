@@ -1,0 +1,23 @@
+.font-size-chooser {
+    display: flex;
+    border-radius: 2px;
+    border: 1px solid #AAAAAA;
+}
+
+.font-size-chooser__button {
+    padding: 4px 6px;
+    font-size: 14px;
+    background-color: transparent;
+}
+
+.font-size-chooser__button.font-size-chooser__button--checked {
+    background-color: #D9D9D9;
+}
+
+.text-field--holder-name .font-size-chooser {
+    margin-left: 16px;
+}
+
+.text-field--job-position .font-size-chooser {
+    margin-left: 16px;
+}

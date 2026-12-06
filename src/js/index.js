@@ -22,6 +22,29 @@
         });
     }
 
+    function configureFontSizeChoosers(textPreviewHolderName, textPreviewJobPosition) {
+        const fontSizeChooserHolderName = document.querySelector('.text-field--holder-name .font-size-chooser');
+        const fontSizeChooserJobPosition = document.querySelector('.text-field--job-position .font-size-chooser');
+
+        const fontSizeChoosers = [fontSizeChooserHolderName, fontSizeChooserJobPosition];
+        const textPreviews = [textPreviewHolderName, textPreviewJobPosition];
+
+        for (let i = 0; i < fontSizeChoosers.length; i++) {
+            const fontSizeChooser = fontSizeChoosers[i];
+            const textPreview = textPreviews[i];
+
+            for (let fontSizeChooserButton of fontSizeChooser.children) {
+                fontSizeChooserButton.addEventListener('click', (event) => {
+                    textPreview.style.fontSize = event.currentTarget.dataset.fontSize;
+                    for (let child of fontSizeChooser.children) {
+                        child.classList.remove('font-size-chooser__button--checked');
+                    }
+                    event.currentTarget.classList.add('font-size-chooser__button--checked');
+                });
+            }
+        }
+    }
+
     const buttonConfirm = document.querySelector('.business-card-constructor__button-confirm');
 
     const inputCompany = document.querySelector('.text-field--company .text-field__input');
@@ -39,6 +62,7 @@
     const textPreviewAddress = document.querySelector('.business-card-frame__secondary-text--address');
 
     handleVisibilityCheckboxes(textPreviewEmail, textPreviewAddress);
+    configureFontSizeChoosers(textPreviewHolderName, textPreviewJobPosition);
 
     buttonConfirm.addEventListener('click', () => {
         textPreviewCompany.textContent = inputCompany.value.trim().length === 0 ? "[Ваша компания]" : inputCompany.value.trim();

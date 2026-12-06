@@ -6,6 +6,7 @@
     <link rel="stylesheet" type="text/css" href="/src/styles/index.css"/>
     <link rel="stylesheet" type="text/css" href="/src/styles/preview.css"/>
     <link rel="stylesheet" type="text/css" href="/src/styles/constructor.css"/>
+    <link rel="stylesheet" type="text/css" href="/src/styles/font-size-chooser.css"/>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,11 +23,25 @@
     </div>
     <div class="text-field text-field--holder-name">
         <p class="text-field__caption">Фамилия, имя, отчество</p>
-        <input class="text-field__input"  type="text">
+        <div class="text-field__input_container">
+            <input class="text-field__input" type="text">
+            <div class="font-size-chooser">
+                <div class="font-size-chooser__button" data-font-size="24px">24px</div>
+                <div class="font-size-chooser__button" data-font-size="26px">26px</div>
+                <div class="font-size-chooser__button font-size-chooser__button--checked" data-font-size="28px">28px</div>
+            </div>
+        </div>
     </div>
     <div class="text-field text-field--job-position">
         <p class="text-field__caption">Должность</p>
-        <input class="text-field__input" type="text">
+        <div class="text-field__input_container">
+            <input class="text-field__input" type="text">
+            <div class="font-size-chooser">
+                <div class="font-size-chooser__button" data-font-size="14px">14px</div>
+                <div class="font-size-chooser__button" data-font-size="16px">16px</div>
+                <div class="font-size-chooser__button font-size-chooser__button--checked" data-font-size="18px">18px</div>
+            </div>
+        </div>
     </div>
     <div class="text-field text-field--phone">
         <p class="text-field__caption">Телефон</p>

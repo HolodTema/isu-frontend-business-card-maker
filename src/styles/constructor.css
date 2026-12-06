@@ -29,6 +29,22 @@
     width: 50%;
 }
 
+.text-field__input_container {
+    display: flex;
+    align-items: center;
+}
+
+.text-field__checkbox {
+    margin-left: 16px;
+}
+
+.text-field__checkbox-caption {
+    font-size: 14px;
+    color: #707070;
+    width: fit-content;
+    margin-left: 4px;
+}
+
 .button {
     background-color: #3f88e8;
     color: white;

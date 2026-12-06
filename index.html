@@ -34,11 +34,19 @@
     </div>
     <div class="text-field text-field--email">
         <p class="text-field__caption">E-mail</p>
-        <input class="text-field__input"  type="text">
+        <div class="text-field__input_container">
+            <input class="text-field__input" type="text">
+            <input class="text-field__checkbox" type="checkbox" checked>
+            <p class="text-field__checkbox-caption">Отображать</p>
+        </div>
     </div>
     <div class="text-field text-field--address">
         <p class="text-field__caption">Адрес</p>
-        <input class="text-field__input"  type="text">
+        <div class="text-field__input_container">
+            <input class="text-field__input"  type="text">
+            <input class="text-field__checkbox" type="checkbox" checked>
+            <p class="text-field__checkbox-caption">Отображать</p>
+        </div>
     </div>
     <button class="button business-card-constructor__button-confirm">Применить</button>
 </div>
@@ -47,9 +55,9 @@
         <p class="business-card-frame__company-name">ООО "Ориентир"</p>
         <p class="business-card-frame__holder-name">Фёдоров Иван Семенович</p>
         <p class="business-card-frame__job-position">Менеджер по развитию</p>
-        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--phone">8 (999) 123-45-67</p>
-        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--email">fedorov.is@orientir.org</p>
-        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--address">Иркутск, Байкальская, 421, оф. 12</p>
+        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--phone business-card-frame__secondary-text--visible">8 (999) 123-45-67</p>
+        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--email business-card-frame__secondary-text--visible">fedorov.is@orientir.org</p>
+        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--address business-card-frame__secondary-text--visible">Иркутск, Байкальская, 421, оф. 12</p>
     </div>
 </div>
 

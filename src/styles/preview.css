@@ -43,4 +43,9 @@
     text-align: left;
     font-size: 14px;
     margin-top: 12px;
+    visibility: hidden;
+}
+
+.business-card-frame__secondary-text--visible {
+    visibility: visible;
 }

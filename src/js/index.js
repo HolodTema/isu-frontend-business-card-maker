@@ -1,4 +1,27 @@
 (function () {
+    function handleVisibilityCheckboxes(textPreviewEmail, textPreviewAddress) {
+        const checkBoxShowEmail = document.querySelector('.text-field--email .text-field__checkbox');
+        const checkBoxShowAddress = document.querySelector('.text-field--address .text-field__checkbox');
+
+        checkBoxShowEmail.addEventListener('change', (event) => {
+            if (event.target.checked) {
+                textPreviewEmail.classList.add('business-card-frame__secondary-text--visible');
+            }
+            else {
+                textPreviewEmail.classList.remove('business-card-frame__secondary-text--visible');
+            }
+        });
+
+        checkBoxShowAddress.addEventListener('change', (event) => {
+            if (event.target.checked) {
+                textPreviewAddress.classList.add('business-card-frame__secondary-text--visible');
+            }
+            else {
+                textPreviewAddress.classList.remove('business-card-frame__secondary-text--visible');
+            }
+        });
+    }
+
     const buttonConfirm = document.querySelector('.business-card-constructor__button-confirm');
 
     const inputCompany = document.querySelector('.text-field--company .text-field__input');
@@ -14,6 +37,8 @@
     const textPreviewPhone = document.querySelector('.business-card-frame__secondary-text--phone');
     const textPreviewEmail = document.querySelector('.business-card-frame__secondary-text--email');
     const textPreviewAddress = document.querySelector('.business-card-frame__secondary-text--address');
+
+    handleVisibilityCheckboxes(textPreviewEmail, textPreviewAddress);
 
     buttonConfirm.addEventListener('click', () => {
         textPreviewCompany.textContent = inputCompany.value.trim().length === 0 ? "[Ваша компания]" : inputCompany.value.trim();

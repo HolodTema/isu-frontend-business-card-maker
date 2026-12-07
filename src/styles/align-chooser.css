@@ -1,0 +1,23 @@
+.align-chooser {
+    display: flex;
+    border-radius: 2px;
+    border: 1px solid #AAAAAA;
+}
+
+.align-chooser__button {
+    padding: 4px 6px;
+    font-size: 14px;
+    background-color: transparent;
+}
+
+.align-chooser__button.align-chooser__button--checked {
+    background-color: #D9D9D9;
+}
+
+.text-field--holder-name .align-chooser {
+    margin-left: 16px;
+}
+
+.text-field--job-position .align-chooser {
+    margin-left: 16px;
+}

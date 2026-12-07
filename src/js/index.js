@@ -1,5 +1,5 @@
 (function () {
-    function handleVisibilityCheckboxes(textPreviewEmail, textPreviewAddress) {
+    function configureVisibilityCheckboxes(textPreviewEmail, textPreviewAddress) {
         const checkBoxShowEmail = document.querySelector('.text-field--email .text-field__checkbox');
         const checkBoxShowAddress = document.querySelector('.text-field--address .text-field__checkbox');
 
@@ -45,6 +45,29 @@
         }
     }
 
+    function configureAlignChoosers(textPreviewHolderName, textPreviewJobPosition) {
+        const alignChooserHolderName = document.querySelector('.text-field--holder-name .align-chooser');
+        const alignChooserJobPosition = document.querySelector('.text-field--job-position .align-chooser');
+
+        const alignChoosers = [alignChooserHolderName, alignChooserJobPosition];
+        const textPreviews = [textPreviewHolderName, textPreviewJobPosition];
+
+        for (let i = 0; i < alignChoosers.length; i++) {
+            const alignChooser = alignChoosers[i];
+            const textPreview = textPreviews[i];
+
+            for (let alignChooserButton of alignChooser.children) {
+                alignChooserButton.addEventListener('click', (event) => {
+                    textPreview.style.textAlign = event.currentTarget.dataset.align;
+                    for (let child of alignChooser.children) {
+                        child.classList.remove('align-chooser__button--checked');
+                    }
+                    event.currentTarget.classList.add('align-chooser__button--checked');
+                });
+            }
+        }
+    }
+
     const buttonConfirm = document.querySelector('.business-card-constructor__button-confirm');
 
     const inputCompany = document.querySelector('.text-field--company .text-field__input');
@@ -61,8 +84,9 @@
     const textPreviewEmail = document.querySelector('.business-card-frame__secondary-text--email');
     const textPreviewAddress = document.querySelector('.business-card-frame__secondary-text--address');
 
-    handleVisibilityCheckboxes(textPreviewEmail, textPreviewAddress);
+    configureVisibilityCheckboxes(textPreviewEmail, textPreviewAddress);
     configureFontSizeChoosers(textPreviewHolderName, textPreviewJobPosition);
+    configureAlignChoosers(textPreviewHolderName, textPreviewJobPosition);
 
     buttonConfirm.addEventListener('click', () => {
         textPreviewCompany.textContent = inputCompany.value.trim().length === 0 ? "[Ваша компания]" : inputCompany.value.trim();

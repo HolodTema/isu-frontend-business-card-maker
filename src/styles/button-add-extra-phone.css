@@ -2,6 +2,11 @@
     display: flex;
     gap: 8px;
 }
+
+.button-add-extra-phone--invisible {
+    display: none;
+}
+
 .button-add-extra-phone__caption {
     /*width: fit-content;*/
     font-size: 14px;

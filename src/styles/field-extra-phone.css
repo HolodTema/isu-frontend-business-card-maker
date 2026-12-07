@@ -1,0 +1,18 @@
+.field-extra-phone {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.field-extra-phone--invisible {
+    display: none;
+}
+
+.field-extra-phone__input {
+    width: 50%;
+}
+
+field-extra-phone__icon {
+    display: block;
+}

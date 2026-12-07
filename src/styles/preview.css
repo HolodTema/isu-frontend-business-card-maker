@@ -49,3 +49,11 @@
 .business-card-frame__secondary-text--visible {
     visibility: visible;
 }
+
+.business-card-frame__secondary-text--extra-phone {
+    display: none;
+}
+
+.business-card-frame__secondary-text--extra-phone.business-card-frame__secondary-text--visible {
+    display: block;
+}

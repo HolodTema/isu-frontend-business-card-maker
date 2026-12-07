@@ -68,12 +68,38 @@
         }
     }
 
+    function configureButtonAddExtraPhone() {
+        const iconAddExtraPhone = document.querySelector('.button-add-extra-phone__icon');
+        const buttonAddExtraPhone = document.querySelector('.button-add-extra-phone');
+
+        const fieldExtraPhone = document.querySelector('.field-extra-phone');
+        const iconRemoveExtraPhone = document.querySelector('.field-extra-phone__icon');
+        const inputExtraPhone = document.querySelector('.field-extra-phone__input');
+
+        const textPreviewExtraPhone = document.querySelector('.business-card-frame__secondary-text--extra-phone');
+
+        iconAddExtraPhone.addEventListener('click', (event) => {
+            buttonAddExtraPhone.classList.add('button-add-extra-phone--invisible');
+            fieldExtraPhone.classList.remove('field-extra-phone--invisible');
+            textPreviewExtraPhone.classList.add('business-card-frame__secondary-text--visible');
+        });
+
+        iconRemoveExtraPhone.addEventListener('click', (event) => {
+            buttonAddExtraPhone.classList.remove('button-add-extra-phone--invisible');
+            fieldExtraPhone.classList.add('field-extra-phone--invisible');
+            textPreviewExtraPhone.textContent = '[Ваш телефон]';
+            inputExtraPhone.value = '';
+            textPreviewExtraPhone.classList.remove('business-card-frame__secondary-text--visible');
+        });
+    }
+
     const buttonConfirm = document.querySelector('.business-card-constructor__button-confirm');
 
     const inputCompany = document.querySelector('.text-field--company .text-field__input');
     const inputHolderName = document.querySelector('.text-field--holder-name .text-field__input');
     const inputJobPosition = document.querySelector('.text-field--job-position .text-field__input');
     const inputPhone = document.querySelector('.text-field--phone .text-field__input');
+    const inputExtraPhone = document.querySelector('.field-extra-phone__input');
     const inputEmail = document.querySelector('.text-field--email .text-field__input');
     const inputAddress = document.querySelector('.text-field--address .text-field__input');
 
@@ -81,18 +107,21 @@
     const textPreviewHolderName = document.querySelector('.business-card-frame__holder-name');
     const textPreviewJobPosition = document.querySelector('.business-card-frame__job-position');
     const textPreviewPhone = document.querySelector('.business-card-frame__secondary-text--phone');
+    const textPreviewExtraPhone = document.querySelector('.business-card-frame__secondary-text--extra-phone');
     const textPreviewEmail = document.querySelector('.business-card-frame__secondary-text--email');
     const textPreviewAddress = document.querySelector('.business-card-frame__secondary-text--address');
 
     configureVisibilityCheckboxes(textPreviewEmail, textPreviewAddress);
     configureFontSizeChoosers(textPreviewHolderName, textPreviewJobPosition);
     configureAlignChoosers(textPreviewHolderName, textPreviewJobPosition);
+    configureButtonAddExtraPhone();
 
     buttonConfirm.addEventListener('click', () => {
         textPreviewCompany.textContent = inputCompany.value.trim().length === 0 ? "[Ваша компания]" : inputCompany.value.trim();
         textPreviewHolderName.textContent = inputHolderName.value.trim().length === 0 ? "[Ваше ФИО]" : inputHolderName.value.trim();
         textPreviewJobPosition.textContent = inputJobPosition.value.trim().length === 0 ? "[Ваша должность]" : inputJobPosition.value.trim();
         textPreviewPhone.textContent = inputPhone.value.trim().length === 0 ? "[Ваш телефон]" : inputPhone.value.trim();
+        textPreviewExtraPhone.textContent = inputExtraPhone.value.trim().length === 0 ? "[Ваш телефон]" : inputExtraPhone.value.trim();
         textPreviewEmail.textContent = inputEmail.value.trim().length === 0 ? "[Ваш email]" : inputEmail.value.trim();
         textPreviewAddress.textContent = inputAddress.value.trim().length === 0 ? "[Ваш адрес]" : inputAddress.value.trim();
     });

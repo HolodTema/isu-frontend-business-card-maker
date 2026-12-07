@@ -9,6 +9,7 @@
     <link rel="stylesheet" type="text/css" href="/src/styles/font-size-chooser.css"/>
     <link rel="stylesheet" type="text/css" href="/src/styles/align-chooser.css"/>
     <link rel="stylesheet" type="text/css" href="/src/styles/button-add-extra-phone.css"/>
+    <link rel="stylesheet" type="text/css" href="/src/styles/field-extra-phone.css"/>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -75,6 +76,10 @@
                 <img class="button-add-extra-phone__icon" src="/assets/images/ic_add_extra_phone.svg" alt="">
                 <p class="button-add-extra-phone__caption">Добавить еще один телефон</p>
             </div>
+            <div class="field-extra-phone field-extra-phone--invisible">
+                <input class="field-extra-phone__input" type="text">
+                <img class="field-extra-phone__icon" src="/assets/images/ic_remove_extra_phone.svg" alt="">
+            </div>
         </div>
     </div>
     <div class="text-field text-field--email">
@@ -97,12 +102,13 @@
 </div>
 <div class="business-card-preview">
     <div class="business-card-frame">
-        <p class="business-card-frame__company-name">ООО "Ориентир"</p>
-        <p class="business-card-frame__holder-name">Фёдоров Иван Семенович</p>
-        <p class="business-card-frame__job-position">Менеджер по развитию</p>
-        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--phone business-card-frame__secondary-text--visible">8 (999) 123-45-67</p>
-        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--email business-card-frame__secondary-text--visible">fedorov.is@orientir.org</p>
-        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--address business-card-frame__secondary-text--visible">Иркутск, Байкальская, 421, оф. 12</p>
+        <p class="business-card-frame__company-name">[Ваша компания]</p>
+        <p class="business-card-frame__holder-name">[Ваше ФИО]</p>
+        <p class="business-card-frame__job-position">[Ваша должность]</p>
+        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--phone business-card-frame__secondary-text--visible">[Ваш телефон]</p>
+        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--extra-phone">[Ваш телефон]</p>
+        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--email business-card-frame__secondary-text--visible">[Ваш email]</p>
+        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--address business-card-frame__secondary-text--visible">[Ваш адрес]</p>
     </div>
 </div>
 

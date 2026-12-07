@@ -1,0 +1,14 @@
+.button-add-extra-phone {
+    display: flex;
+    gap: 8px;
+}
+.button-add-extra-phone__caption {
+    /*width: fit-content;*/
+    font-size: 14px;
+    color: #707070;
+}
+
+.button-add-extra-phone__icon {
+    display: block;
+
+}

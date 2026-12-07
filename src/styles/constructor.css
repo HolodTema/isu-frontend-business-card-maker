@@ -18,6 +18,11 @@
     margin-top: 16px;
 }
 
+.text-field__footer {
+    display: flex;
+    margin-top: 8px;
+}
+
 .text-field__caption {
     color: #707070;
     font-size: 14px;

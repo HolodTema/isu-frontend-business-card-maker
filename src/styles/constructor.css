@@ -55,6 +55,8 @@
     border-radius: 32px;
     border: none;
     padding: 8px 24px;
+    user-select: none;
+    caret-color: transparent;
 }
 
 .business-card-constructor__button-confirm {

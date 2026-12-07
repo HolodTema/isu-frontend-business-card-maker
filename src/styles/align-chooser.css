@@ -8,6 +8,8 @@
     padding: 4px 6px;
     font-size: 14px;
     background-color: transparent;
+    user-select: none;
+    caret-color: transparent;
 }
 
 .align-chooser__button.align-chooser__button--checked {

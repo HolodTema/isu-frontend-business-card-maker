@@ -1,0 +1,19 @@
+
+.color-chooser {
+    display: flex;
+    gap: 4px;
+}
+
+.color-chooser__button {
+    width: 12px;
+    height: 12px;
+    border-radius: 18px;
+    border: 6px solid #000000;
+    background-color: #000000;
+    user-select: none;
+    caret-color: transparent;
+}
+
+.color-chooser__button.color-chooser__button--checked {
+    background-color: #ffffff;
+}

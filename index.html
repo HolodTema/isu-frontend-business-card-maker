@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <link rel="stylesheet" type="text/css" href="/src/styles/index.css"/>
     <link rel="stylesheet" type="text/css" href="/src/styles/preview.css"/>
     <link rel="stylesheet" type="text/css" href="/src/styles/constructor.css"/>
@@ -10,6 +10,7 @@
     <link rel="stylesheet" type="text/css" href="/src/styles/align-chooser.css"/>
     <link rel="stylesheet" type="text/css" href="/src/styles/button-add-extra-phone.css"/>
     <link rel="stylesheet" type="text/css" href="/src/styles/field-extra-phone.css"/>
+    <link rel="stylesheet" type="text/css" href="/src/styles/color-chooser.css"/>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,7 +23,7 @@
     <p class="business-card-constructor__header">Конструктор визиток</p>
     <div class="text-field text-field--company">
         <p class="text-field__caption">Наименование организации</p>
-        <input class="text-field__input"  type="text">
+        <input class="text-field__input" type="text">
     </div>
     <div class="text-field text-field--holder-name">
         <p class="text-field__caption">Фамилия, имя, отчество</p>
@@ -42,7 +43,18 @@
             <div class="font-size-chooser">
                 <div class="font-size-chooser__button" data-font-size="24px">24px</div>
                 <div class="font-size-chooser__button" data-font-size="26px">26px</div>
-                <div class="font-size-chooser__button font-size-chooser__button--checked" data-font-size="28px">28px</div>
+                <div class="font-size-chooser__button font-size-chooser__button--checked" data-font-size="28px">28px
+                </div>
+            </div>
+        </div>
+        <div class="text-field__footer">
+            <div class="color-chooser">
+                <div class="color-chooser__button color-chooser__button--checked" data-color="#000000"></div>
+                <div class="color-chooser__button" data-color="#3F88E8"></div>
+                <div class="color-chooser__button" data-color="#E83F56"></div>
+                <div class="color-chooser__button" data-color="#097A14"></div>
+                <div class="color-chooser__button" data-color="#DCA40A"></div>
+                <div class="color-chooser__button" data-color="#DC0AD5"></div>
             </div>
         </div>
     </div>
@@ -64,13 +76,25 @@
             <div class="font-size-chooser">
                 <div class="font-size-chooser__button" data-font-size="14px">14px</div>
                 <div class="font-size-chooser__button" data-font-size="16px">16px</div>
-                <div class="font-size-chooser__button font-size-chooser__button--checked" data-font-size="18px">18px</div>
+                <div class="font-size-chooser__button font-size-chooser__button--checked" data-font-size="18px">
+                    18px
+                </div>
+            </div>
+        </div>
+        <div class="text-field__footer">
+            <div class="color-chooser">
+                <div class="color-chooser__button color-chooser__button--checked" data-color="#474747"></div>
+                <div class="color-chooser__button" data-color="#202020"></div>
+                <div class="color-chooser__button" data-color="#636363"></div>
+                <div class="color-chooser__button" data-color="#9E9E9E"></div>
+                <div class="color-chooser__button" data-color="#BBBBBB"></div>
+                <div class="color-chooser__button" data-color="#E3E3E3"></div>
             </div>
         </div>
     </div>
     <div class="text-field text-field--phone">
         <p class="text-field__caption">Телефон</p>
-        <input class="text-field__input"  type="text">
+        <input class="text-field__input" type="text">
         <div class="text-field__footer">
             <div class="button-add-extra-phone">
                 <img class="button-add-extra-phone__icon" src="/assets/images/ic_add_extra_phone.svg" alt="">
@@ -93,7 +117,7 @@
     <div class="text-field text-field--address">
         <p class="text-field__caption">Адрес</p>
         <div class="text-field__input_container">
-            <input class="text-field__input"  type="text">
+            <input class="text-field__input" type="text">
             <input class="text-field__checkbox" type="checkbox" checked>
             <p class="text-field__checkbox-caption">Отображать</p>
         </div>
@@ -105,13 +129,16 @@
         <p class="business-card-frame__company-name">[Ваша компания]</p>
         <p class="business-card-frame__holder-name">[Ваше ФИО]</p>
         <p class="business-card-frame__job-position">[Ваша должность]</p>
-        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--phone business-card-frame__secondary-text--visible">[Ваш телефон]</p>
-        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--extra-phone">[Ваш телефон]</p>
-        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--email business-card-frame__secondary-text--visible">[Ваш email]</p>
-        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--address business-card-frame__secondary-text--visible">[Ваш адрес]</p>
+        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--phone business-card-frame__secondary-text--visible">
+            [Ваш телефон]</p>
+        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--extra-phone">[Ваш
+            телефон]</p>
+        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--email business-card-frame__secondary-text--visible">
+            [Ваш email]</p>
+        <p class="business-card-frame__secondary-text business-card-frame__secondary-text--address business-card-frame__secondary-text--visible">
+            [Ваш адрес]</p>
     </div>
 </div>
-
 <script type="module" src="/src/js/index.js"></script>
 </body>
 </html>
